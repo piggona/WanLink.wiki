@@ -12,11 +12,11 @@ Welcome to the WanLink wiki!
 
 ***
 ## 技术实现：
-Javascript: 页面动态交互设计(bootstrap)
-Ajax :异步提交
-Django 2.0 :python3 MTV后端
-Mysql :数据库
-Xadmin(自己改进版） :网站后台
+1. Javascript: 页面动态交互设计(bootstrap)
+2. Ajax :异步提交
+3. Django 2.0 :python3 MTV后端
+4. Mysql :数据库
+5. Xadmin(自己改进版） :网站后台
 
 ***
 ## 进度记录
