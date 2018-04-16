@@ -24,3 +24,4 @@ Welcome to the WanLink wiki!
 
 version 0.4 ：master_branch----数据库及后台设计完全，基础前端搭建完毕；未完成3、4、5
 version 0.8(demo) ：VtoT_demo----实现3、4
+version 1.0(demo) : demo_version----可以完成基本功能
